@@ -1,0 +1,17 @@
+Statment:
+I included a screenshoot of the assignment in diffrent sizes and directions.
+
+Question:
+Were i able to satisfy all the demands, and how?
+
+
+Answers:
+
+Switching direction: 
+=> i used margin-inline-start/end , so label and number swipe side automatically.
+
+diffrent screen sizing:
+=> At 1200: we set the max-width to 1080 so it keep the layout clear even on big screens.
+=> At 390/320: a media queryat max-width 800 and made sure that grid is only one column, so cards stack
+
+
