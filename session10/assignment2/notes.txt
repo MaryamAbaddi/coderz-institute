@@ -1,0 +1,6 @@
+Question:
+What is the diffrence between sticky and fixed?
+
+Answer:
+fixed:is always visible and pinned to the window.
+sticky:scroll normally until it reach top :0 then stay stuck
