@@ -1,0 +1,171 @@
+.booking {
+  position:relative;
+  padding-top:40px;
+}
+
+.badge {
+  position: absolute;
+  top:10px;
+  inset-inline-end: 12px;
+  padding:3px 10px;
+  border-radius:20px;
+  background:var(--soft);
+  color:var(--accent);
+  font-size:12px;
+}
+
+.booking-count {
+  font-size:32px;
+  color:var(--accent);
+  font-weight:bold;
+}
+
+.booking-count span {
+  font-size:14px;
+  margin-inline-start:8px;
+}
+
+.intro-note {
+  position:relative;
+  top:8px;
+  margin-bottom:8px;
+  color:var(--muted);
+}
+
+.notice-stage {
+  position:relative;
+  height:175px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:white;
+
+}
+
+.notice {
+  position:absolute;
+  width:220px;
+  height:100px;
+  padding:14px;
+  border-radius:10px;
+}
+
+.urgent {
+  top:14px;
+  right:14px;
+  background:#FEF3C7;
+  color:#92400E;
+    z-index:2;
+}
+
+.routine {
+  top:55px;
+  right:65px;
+  z-index:1;
+  background:var(--soft);
+  padding-top:60px;
+  height:105px;
+  font-size:13px;
+}
+
+.notice p {
+  font-size:12px;
+  margin:0;
+}
+
+.requests {
+  height:280px;
+  overflow-y: auto;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:12px;
+    scrollbar-width: none;  
+}
+
+
+
+.requests::-webkit-scrollbar {
+  display: none;                
+}
+
+
+.requests-title {
+  position:sticky;
+  top:0;
+  background:var(--accent);
+  color:white;
+  padding:12px 18px;
+  margin:0;
+}
+
+.request {
+  padding:16px 18px;
+  border-bottom:1px solid var(--line);
+}
+
+.request p {
+  color:var(--muted);
+  margin:5px 0 0;
+  font-size:14px;
+}
+
+.event-scroll {
+  overflow-x:auto;
+  scrollbar-width: none;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px;
+}
+
+
+
+event-scroll::-webkit-scrollbar {
+  display: none;                
+}
+
+.event-row {
+  display:flex;
+  gap:12px;
+  width:998px;
+}
+
+.event {
+  width:190px;
+  padding:20px 12px;
+  border-radius:8px;
+  background:var(--soft);
+  text-align:center;
+  font-size:14px;
+}
+
+.help-link {
+  position:fixed;
+  bottom:20px;
+  inset-inline-end:20px;
+  padding:10px 20px;
+  background:var(--accent);
+  color:white;
+  border-radius:30px;
+  text-decoration:none;
+  z-index:5;
+}
+
+.footer {
+  padding-bottom:100px;
+}
+
+@media(max-width:800px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+    .notice {
+    width: 70%;
+  }
+  .urgent {
+    inset-inline-end: 14px;
+  }
+  .routine {
+    inset-inline-end: 40px;
+  }
+
+}

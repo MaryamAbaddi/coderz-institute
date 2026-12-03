@@ -1,0 +1,49 @@
+These are all the problems i found and fixed:
+
+1-Badge in the wrone place
+=>
+.booking was position: static, so the absolute badge measured from the page, not the card. The small top padding also put the title level with the badge.
+Fix: .booking { position: relative; padding-top: 40px; } and the badge stays position: absolute; top: 10px; inset-inline-end: 12px;.
+Proof: the badge sits in the card's end corner, above the title, and swaps sides when dir changes.
+
+2-Routine notice covering urgent notice 
+=>
+Z-index were set wrong 
+Fix:i set .urgent{z-index:2} .routine{z-index:1}
+Proof:the urgent is on top of routine
+
+3-Request box didnt scroll
+=>
+Overflow was hidden
+Fix: i added overflow-y:auto,and wrote scrollbar-width: none and ::-webkit-scrollbar { display: none; } to hide the bar.
+Proof:You can scroll the 280px request box.
+
+4-Request title didnt stay at top.
+=>
+Position sticky with no top.
+Fix:added a top:0 
+Proof:now it sticks and stay at top while box scroll.
+
+5-Event row didnt scroll sideways
+=>
+Overflow-x: visible caused it.
+Fix: i added overflow-x:auto and hid the scrollbar as well.
+Proof:You can scroll the row in sideways 
+
+6:Last box padding was too big.
+=>
+Padding in card panel is set to 44px.
+Fix:set the padding to a reasonable number which is 22px.
+Proof:the box match the refrence screenshotted.
+
+7:help link moved with the page.
+=>
+The position was set to absolute in .help-link.
+Fix:changed it to fixed.
+Proof
+
+8:into note didnt move.
+=>
+Postion static ignored top.
+Fix:changed the postion to relative
+Proof:the note is 8px lower
