@@ -5,10 +5,12 @@
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link rel="stylesheet" href="css/shared.css">
+		<link rel="stylesheet" href="css/styles.css">
 	</head>
 	<body>
 		<header class="header-site">
 			<div class="container">
+			<a href="index.html">
 			<div class="logo">
 					<span>م</span>
 					<div>
@@ -16,51 +18,168 @@
 						<p>مساحة لتوسيع مهاراتك</p>
 					</div>
 				</div>
+			</a>
 			<nav>
-				<a href="#" aria-current="page">الرئيسية</a>
-				<a href="#" >الدورات</a>
-				<a href="#" >تفاصيل الدورة</a>
-				<a href="#" >البرنامج</a>
-				<a href="#" >تواصل معنا</a>
+				<a href="index.html" aria-current="page">الرئيسية</a>
+				<a href="courses.html" >الدورات</a>
+				<a href="course.html" >تفاصيل الدورة</a>
+				<a href="schedule.html" >البرنامج</a>
+				<a href="contact.html" >تواصل معنا</a>
 			</nav>
 			</div>
 		</header>
 		<main>
-			<section class="section">
-				<div class="container">
-					<div>
-					<span>
+			<section class="section container intro-grid">
+				<div>
+					<div class="hero-panel">
+					<span class="badge">
 						تعلم عملي خطوة بخطوة
 					</span>
 					<h1>مساحة جديدة لمهاراتك القادمة</h1>
-					<p>في مدار, تبدأ بفكرة وتصل الى مشروع تفتخر به. اختر مشارك وجرب , وشارم ما تعلمته</p>
+					<p>في مدار, تبدأ بفكرة وتصل الى مشروع تفتخر به, اختر مسارك, جرب , وشارك ما تعلمته</p>
 					</div>
-					<div>
-						<span><strong>06</strong>مسارات عملية فعيلة</span>
-						<span><strong>100%</strong>تعلم بالتطبيق</span>
+					<div class="btn-group">
+						<a href="courses.html" class="btn primary-btn">اكتشف الدورات</a>
+						<a href="schedule.html" class="btn secondary-btn">شاهد البرنامج</a>
+					</div>
+					<div class="num">
+						<span><b>06</b> مسارات عملية فعلية</span>
+						<span><b>100%</b> تعلم بالتطبيق</span>
 					</div>
 				</div>
-				<div class="container">
-					<div>
+				<div class="dark-panel">
+					<div class="row-dis">
 						<span>رحلتك في مدار</span>
 						<span>03/01</span>
 					</div>
 					<div>
-						<span>HTML</span>
-						<span>CSS</span>
-						<span>GIT</span>
+						<button class="btn mini-cards">HTML</button>
+						<button class="btn mini-cards">CSS</button>
+						<button class="btn mini-cards">GIT</button>
 					</div>
 					<div>
 						<h3>ابن شيئا يشبهك</h3>
 						<p>فكرة واضحة, وتخطيط مرن, وتفاصيل تصنع الفرق.</p>
 					</div>
-					<div>
+					<div class="white-box dot">
+						●
+						<div>
 						<span>خطوتك الاولى جاهزة</span>
 						<p>اختر المسار وابدأ تطبيق</p>
+						</div>
 					</div>
 				</div>
 			</section>
-		</main>
-	</body>
+			<section class="section container">
+				<div class="intro">
+					<div>
+						<span class="eyebrow">ابدأ من هنا</span>
+						<h2>مسارات تصنع فرقا</h2>
+						<p>محتوى واضح ومشروعات صغيرة في كل خطوة</p>
+					</div>
+					<a href="">عرض جميع الدورات ←</a>
+				</div>
+				<div class="grid-3">
+					<article class="card card-course">
+						<div class="card-title">
+							<span>WEB</span>
+							<span class="badge">الاكثر طلبا</span>
+						</div>
+						<h3>اساسيات تطوير الويب</h3>
+						<p class="muted-text">من اول عنصر HTML الى موقع متكامل بصفحات مترابطة</p>
+						<div class="row-dis">
+							<span>6 اسابيع</span>
+							<span>12 لقاء</span>
+						</div>
+						<a href="course.html" class="btn secondary-btn">استكشف المسار</a>
+					</article>
+					<article class="card card-course">
+						<div class="card-title">
+							<span>CSS</span>
+							<span class="badge">للمبتدئين</span>
+						</div>
+						<h3>تنسيق واجهات واضحة</h3>
+						<p class="muted-text">تدرب على الالوان والخطوط والمسافات لبناء تجربة سهلة القراءة</p>
+						<div class="row-dis">
+							<span>4 اسابيع</span>
+							<span>8 لقاءات</span>
+						</div>
+						<a href="contact.html" class="btn secondary-btn">اسأل عن المسار</a>
+					</article>	
+					<article class="card card-course">
+						<div class="card-title">
+							<span>GRID</span>
+							<span class="badge">تطبيق عملي</span>
+						</div>
+						<h3>تخطيطات مرنة للشاشة</h3>
+						<p class="muted-text">رتب البطاقات والمحاور واختبر المحاذاة على مختلف احجام الشاشة</p>
+						<div class="row-dis">
+							<span>3 اسابيع</span>
+							<span>6 لقاءات</span>
+						</div>
+						<a href="contact.html" class="btn secondary-btn">اسأل عن المسار</a>
+					</article>	
+				</div>
+			</section>
+			<section class="section container">
+				<div class="intro">
+					<div>
+						<span class="eyebrow">مساحة المعرفة</span>
+						<h2>ادوات ترافق رحلتك</h2>
+						<p>مهارات مترابطة , يجمعها التطبيق</p>
+					</div>
+				</div>
+				<div class="skill-grid">
+					<span class="skill-card">HTML</span>
+					<span class="skill-card">CSS</span>
+					<span class="skill-card">Flexbox</span>
+					<span class="skill-card">Grid</span>
+					<span class="skill-card">Git</span>
+					<span class="skill-card devtools">DevTools</span>
+				</div>
+			</section>
+			<section class="section container">
+				<div class="cta-strip">
+					<div>
+						<h3>ابدأ بخطوة واضحة </h3>
+						<p>تعرف على اساسيات تطوير الويب وخطة اللقاءات</p>
+					</div>
+					<a href="course.html" class="btn primary-btn">تفاصيل الدورة</a>
+				</div>
 
+			</section>
+		</main>
+		<a class="help-link" href="contact.html" aria-label="تواصل معنا">؟</a>
+		<footer class="footer-site">
+			<div class="container">
+				<div class="footer-grid">
+					<div>
+        				<h2 class="footer-brand">مدار</h2>
+						<p>نتعلّم بخطوات واضحة، ونحوّل المعرفة إلى صفحات نستطيع مشاركتها.</p>
+						<p>أكاديمية افتراضية لأغراض التدريب.</p>
+					</div>
+					<nav aria-label="اكتشف">
+						<h3>اكتشف</h3>
+							<ul>
+								<li><a href="courses.html">كل الدورات</a></li>
+								<li><a href="schedule.html">برنامج اللقاءات</a></li>
+								<li><a href="course.html#syllabus">خطة التعلّم</a></li>
+							</ul>
+					</nav>
+					<nav aria-label="روابط مفيدة">
+						<h3>روابط مفيدة</h3>
+							<ul>
+								<li><a href="assets/guide.pdf" download>تحميل دليل الدورة</a></li>
+								<li><a href="contact.html#faq">الأسئلة المتكررة</a></li>
+								<li><a href="contact.html">تواصل معنا</a></li>
+							</ul>
+      				</nav>
+				</div>
+				   <div class="footer-bottom">
+						<span>مدار | مشروع نهائي HTML &amp; CSS</span>
+						<span>من الفكرة إلى صفحة متكاملة</span>
+    				</div>
+			</div>
+		</footer>
+	</body>
 </html>
