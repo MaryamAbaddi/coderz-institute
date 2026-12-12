@@ -163,6 +163,24 @@ nav a[aria-current="page"]
      font-weight: 700;
 }
 
+.page-intro
+{ 
+	padding: 40px 0 32px; 
+}
+
+.page-intro span
+{
+	color:var(--primary);
+	font-size: 16px;
+	font-weight: bold;
+}
+
+.page-intro .muted-text
+{
+	font-size: 16px;
+	max-width: 720px;
+}
+
 .btn
 {
     font-size: 14px;
