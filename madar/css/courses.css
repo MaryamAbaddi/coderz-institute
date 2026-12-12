@@ -1,0 +1,51 @@
+.page-intro
+{ 
+	padding: 40px 0 32px; 
+}
+
+.page-intro span
+{
+	color:var(--primary);
+	font-size: 16px;
+	font-weight: bold;
+}
+
+.page-intro .muted-text
+{
+	font-size: 16px;
+	max-width: 720px;
+}
+
+.pill-link
+{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px; 
+	margin-bottom: 32px;
+}
+
+.pill-link a 
+{
+	background-color: var(--surface);
+	color: var(--primary);
+	text-decoration: none;
+	padding:8px 18px;
+	font-size: 14px;
+	border:1px solid var(--border);
+	border-radius: var(--radius-pill);
+}
+
+
+
+.card-course p 
+{ 
+	font-size: 14px; 
+	margin: 0; 
+}
+
+
+.found
+{
+	margin-bottom: 24px;
+	align-items: center;
+}

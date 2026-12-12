@@ -51,11 +51,7 @@
 	font-weight: 700; 
 }
 
-.row-dis 
-{ 	
-	display: flex; 
-	justify-content: space-between; 
-}
+
 
 
 .mini-cards
@@ -133,8 +129,6 @@
     color: var(--primary);
 } 
 
-
-
 .intro p
 {
     font-size: 13px;
@@ -142,34 +136,6 @@
     font-weight: 500;
     margin-bottom: 0;
 }
-
-.card-title
-{
-    display:flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: var(--light-green);
-    border-radius: var(--radius-card);
-    padding: 20px;
-    gap:16px;
-    margin-bottom:0;
-    min-height: 112px;
-}
-
-.card-title span:first-child {
-  font-size: 30px;
-  font-weight: 700;
-  color: var(--primary);
-}
-
-.card-title .badge
-{
-    white-space: nowrap;
-    flex-shrink: 0; 
-    background-color: var(--surface);
-    align-self: center;
-}
-
 
 .skill-grid
 {
