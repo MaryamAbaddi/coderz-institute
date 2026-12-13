@@ -140,3 +140,45 @@
 .aa a{
 	color: var(--primary);
 }
+
+@media (max-width: 1023px)
+{
+	.course-layout
+	{
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+
+	.summary-card
+	{
+		position: static;
+		order: -1;
+	}
+}
+
+@media (min-width: 640px) and (max-width: 1023px)
+{
+	.summary-actions
+	{
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 639px)
+{
+	.summary-card
+	{
+		padding: 20px;
+	}
+
+	.plan-row
+	{
+		padding: 18px;
+		gap: 12px;
+	}
+
+	.preview-frame
+	{
+		height: 390px;
+	}
+}

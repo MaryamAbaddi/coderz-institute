@@ -165,3 +165,42 @@ th
   background: var(--light-green);
   color: var(--primary);
 }
+
+@media (max-width: 1023px)
+{
+	.schedule-layout
+	{
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+}
+
+@media (max-width: 639px)
+{
+	.meetings
+	{
+		height: 400px;
+	}
+
+	.meetings-head
+	{
+		padding: 16px;
+	}
+
+	.meetings-head h2
+	{
+		font-size: 18px;
+	}
+
+	.meeting-row
+	{
+		grid-template-columns: 68px 1fr;
+		gap: 12px;
+		padding: 20px;
+	}
+
+	.meeting-row h3
+	{
+		margin: 16px 0;
+	}
+}

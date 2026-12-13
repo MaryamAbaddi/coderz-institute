@@ -126,4 +126,38 @@
 	font-size: 12px; 
 }
 
+@media (max-width: 639px)
+{
+	.grid-2
+	{
+		grid-template-columns: 1fr;
+		gap: 16px;
+	}
 
+	.contact-card a
+	{
+		font-size: 16px;
+	}
+
+	.cards-stacked
+	{
+		height: 250px;
+	}
+
+	.card-1,
+	.card-2
+	{
+		padding: 20px;
+	}
+
+	.card-1
+	{
+		min-height: 175px;
+	}
+
+	.card-2
+	{
+		height: 218px;
+		padding-top: 150px;
+	}
+}

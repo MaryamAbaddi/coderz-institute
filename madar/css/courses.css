@@ -32,3 +32,11 @@
 	margin-bottom: 24px;
 	align-items: center;
 }
+
+@media (max-width: 639px)
+{
+	.card-course h3
+	{
+		font-size: 18px;
+	}
+}

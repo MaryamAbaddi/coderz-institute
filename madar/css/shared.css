@@ -411,3 +411,151 @@ button:focus-visible
 	border-top: 1px solid var(--footer-border);
 	font-size: 12px; 
 }
+
+
+@media (max-width: 1023px)
+{
+	.header-site .container
+	{
+		gap: 16px;
+	}
+
+	nav
+	{
+		gap: 4px;
+	}
+
+	nav a
+	{
+		padding: 8px;
+	}
+
+	.grid-3
+	{
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.footer-grid
+	{
+		gap: 32px;
+	}
+}
+
+@media (max-width: 639px)
+{
+	.container
+	{
+		width: calc(100% - 32px);
+	}
+
+	h1
+	{
+		font-size: 30px;
+		letter-spacing: -1px;
+	}
+
+	h2
+	{
+		font-size: 24px;
+	}
+
+	h3
+	{
+		font-size: 18px;
+	}
+
+	.section
+	{
+		padding-block: 32px;
+	}
+
+	.header-site .container
+	{
+		flex-wrap: wrap;
+		gap: 12px;
+	}
+
+	.logo .name
+	{
+		font-size: 22px;
+	}
+
+	nav
+	{
+		width: 100%;
+	}
+
+	nav a
+	{
+		font-size: 13px;
+		padding: 7px 9px;
+		border-radius: 8px;
+	}
+
+	.btn
+	{
+		padding: 10px 16px;
+	}
+
+	.btn-group
+	{
+		gap: 8px;
+	}
+
+	.card
+	{
+		padding: 20px;
+	}
+
+	.grid-3
+	{
+		grid-template-columns: 1fr;
+		gap: 16px;
+	}
+
+	.card-title
+	{
+		min-height: 96px;
+	}
+
+	.cta-strip
+	{
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.footer-site
+	{
+		margin-top: 32px;
+	}
+
+	.footer-grid
+	{
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+
+	.footer-bottom
+	{
+		gap: 12px;
+	}
+
+	.page-intro
+	{
+		padding: 28px 0 24px;
+	}
+}
+
+@media (max-width: 639px)
+{
+	.footer-site h3
+	{
+		font-size: 16px;
+	}
+
+	.footer-site ul
+	{
+		display: grid;
+		gap: 8px;
+	}
+}

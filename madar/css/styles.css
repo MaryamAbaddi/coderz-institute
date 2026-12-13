@@ -174,3 +174,78 @@
    justify-self: start;
   align-self: end;
 }
+
+@media (max-width: 1023px)
+{
+	.intro-grid
+	{
+		grid-template-columns: 1fr;
+		gap: 32px;
+		padding-block: 48px;
+	}
+
+	.hero-panel h1
+	{
+		font-size: 40px;
+	}
+
+	.hero-panel p
+	{
+		max-width: none;
+	}
+
+	.skill-grid
+	{
+		grid-template-columns: repeat(3, 160px);
+	}
+}
+
+@media (max-width: 639px)
+{
+	.intro-grid
+	{
+		padding-block: 32px;
+	}
+
+	.hero-panel h1
+	{
+		font-size: 32px;
+	}
+
+	.hero-panel p
+	{
+		font-size: 16px;
+	}
+
+	.dark-panel
+	{
+		padding: 24px;
+		min-height: 350px;
+	}
+
+	.mini-cards
+	{
+		padding: 10px 12px;
+		font-size: 20px;
+	}
+
+	.intro
+	{
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+	}
+
+	.skill-grid
+	{
+		grid-template-columns: repeat(2, 120px);
+		grid-template-rows: repeat(3, 64px);
+		gap: 12px;
+		padding: 16px;
+	}
+
+	.skill-card
+	{
+		width: 108px;
+	}
+}
